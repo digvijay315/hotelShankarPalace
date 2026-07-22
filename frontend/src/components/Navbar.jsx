@@ -49,7 +49,7 @@ export default function Navbar({ currentUser, onLogout, theme, toggleTheme, togg
 
           {currentUser && currentUser.role === "staff" && (
             <div className="flex items-center gap-2 bg-slate-900/60 border border-slate-800/80 p-1.5 rounded-xl mr-2">
-              <button
+              {/* <button
                 onClick={() => navigate("/staff")}
                 className={`px-4 py-1.5 rounded-lg text-sm font-medium transition-all ${
                   window.location.pathname === "/staff"
@@ -58,7 +58,7 @@ export default function Navbar({ currentUser, onLogout, theme, toggleTheme, togg
                 }`}
               >
                 Restaurant
-              </button>
+              </button> */}
               <button
                 onClick={() => navigate("/staff/rooms")}
                 className={`px-4 py-1.5 rounded-lg text-sm font-medium transition-all ${
@@ -69,7 +69,7 @@ export default function Navbar({ currentUser, onLogout, theme, toggleTheme, togg
               >
                 Room Booking
               </button>
-              <button
+              {/* <button
                 onClick={() => navigate("/staff/kot")}
                 className={`px-4 py-1.5 rounded-lg text-sm font-medium transition-all ${
                   window.location.pathname === "/staff/kot"
@@ -78,7 +78,7 @@ export default function Navbar({ currentUser, onLogout, theme, toggleTheme, togg
                 }`}
               >
                 KOT Billing
-              </button>
+              </button> */}
               <button
                 onClick={() => navigate("/staff/advance-bookings")}
                 className={`px-4 py-1.5 rounded-lg text-sm font-medium transition-all whitespace-nowrap ${
@@ -89,7 +89,7 @@ export default function Navbar({ currentUser, onLogout, theme, toggleTheme, togg
               >
                 Advance Bookings
               </button>
-              <button
+              {/* <button
                 onClick={() => navigate("/staff/grc")}
                 className={`px-4 py-1.5 rounded-lg text-sm font-medium transition-all ${
                   window.location.pathname === "/staff/grc"
@@ -98,7 +98,7 @@ export default function Navbar({ currentUser, onLogout, theme, toggleTheme, togg
                 }`}
               >
                 Print GRC
-              </button>
+              </button> */}
             </div>
           )}
 

@@ -143,7 +143,7 @@ export default function App() {
           path="/staff"
           element={
             <StaffRoute currentUser={currentUser} handleLogout={handleLogout} theme={theme} toggleTheme={toggleTheme}>
-              <StaffBilling />
+              <StaffRoomBooking />
             </StaffRoute>
           }
         />
